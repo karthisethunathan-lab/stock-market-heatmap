@@ -537,5 +537,16 @@
     "change1w": 2.8,
     "change1m": 1.93,
     "changeYtd": 10.91
+  },
+  {
+    "symbol": "ANT",
+    "name": "Anthropic, PBC",
+    "sector": "Technology",
+    "marketCap": 1106624380928,
+    "price": 82.79,
+    "change1d": 1.08,
+    "change1w": -14.8,
+    "change1m": -14.8,
+    "changeYtd": -14.8
   }
 ]

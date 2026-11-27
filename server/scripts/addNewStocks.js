@@ -126,6 +126,13 @@ const newInStocksMeta = [
 // US new stocks definition
 const newUsStocksMeta = [
   {
+    symbol: 'ANT',
+    name: 'Anthropic, PBC',
+    sector: 'Technology',
+    industry: 'Artificial Intelligence & Foundation Models',
+    indices: ['Nasdaq-100', 'Popular ETFs'],
+  },
+  {
     symbol: 'ARM',
     name: 'Arm Holdings plc',
     sector: 'Technology',
